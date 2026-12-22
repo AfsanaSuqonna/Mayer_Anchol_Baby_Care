@@ -1,0 +1,384 @@
+/* css for mayer anchol baby care */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    color: #263238;
+    background-image: url("background.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+.top-bar{
+    background: #8f4b65;
+    color: #ffffff;
+    font-size: 14px;
+    padding: 9px 0;
+}
+
+.top-content {
+   display: flex;
+   justify-content: space-between;
+   gap: 15px;
+   flex-wrap: wrap;
+}
+
+.site-header {
+    background: #ffffff;
+    border-bottom: 1px solid #f3dfe6;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+
+}
+
+.nav-container {
+    min-height: 78px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo {
+    color: #8f4b65;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration:none;
+    line-height: 1.2;
+}
+.logo span{
+    display: block;
+    color: #d49a36;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+nav{
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+nav a {
+    color: #34433f;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+nav a:hover,
+footer a:hover {
+    color: #d49a36;
+}
+
+.button {
+    display: inline-block;
+    background: #d49a36;
+    color: #ffffff;
+    padding: 12px 22px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #d49a36;
+}
+
+.button:hover{
+    background: #b77d20;
+    border-color: #b77d20;
+}
+
+.nav-button {
+    padding: 9px 16px;
+    white-space: nowrap;
+}
+.hero {
+    background: url("trusted-care.png") center / cover no-repeat;
+    padding: 100px 0;
+}
+.hero-content {
+    max-width: 850px;
+    text-align: center;
+}
+.eyebrow{
+    color:#b77d20 ;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+h1{
+    color:#8f4b65 ;
+    font-size: 48px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+.hero-text{
+    max-width: 760px;
+    margin: 0 auto 12px;
+    color:  #52615c;
+    font-size: 17px;
+}
+.hero-actions{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+    flex-wrap: wrap;
+}
+.button-outline{
+    color: #8f4b65;;
+    background-color: transparent;
+    border-color:#8f4b65 ;
+}
+
+.button-outline:hover{
+    color: #ffffff;
+    background:#8f4b65;
+    border-color: #8f4b65;
+}
+.trust-section{
+    padding: 55px 0;
+    background:#8f4b65 ;
+}
+.trust-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 22px;
+    margin-bottom: 30px;
+}
+.trust-card{
+    text-align: center;
+    padding:25px;
+    background:#ffffff ;
+    border-radius: 8px;
+}
+.trust-card h3 {
+    color: #8f4b65;
+    margin-bottom: 8px;
+    font-size: 21px;
+}
+
+.trust-card p {
+    color: #68756f;
+    font-size: 14px;
+}
+.center{
+    text-align: center;
+}
+.section{
+    padding: 80px 0;
+
+}
+.section-heading{
+    text-align: center;
+    margin-bottom:38px;
+}
+.section-heading h2,
+.contact-box h2,
+.callout h2 {
+    color: #8f4b65;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+.section-heading > p:last-child {
+    color: #68756f;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card{
+    background: #ffffff;
+    border: 1px solid #f2dfe6;
+    border-radius: 9px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(143, 75, 101, 0.08);
+    
+}
+.service-card img{
+       width: 100%;
+       height: 220px;
+       object-fit: cover;
+       display: block;
+}
+.service-body{
+    padding: 23px;
+}
+.service-body h3,
+.area-card h3 {
+    color: #8f4b65;
+    font-size: 21px;
+    margin-bottom: 10px;
+}
+.service-body p,
+.area-card p {
+    color: #64716b;
+    font-size: 14px;
+}
+.service-body ul{
+    margin: 16px 0 0 20px;
+    color: #8f4b65;
+    font-size: 14px;
+}
+.service-body li {
+    margin-bottom: 5px;
+}
+.callout {
+    background: #8f4b65;
+    padding: 55px 0;
+}
+.callout-content {
+    display:flex ;
+    align-items: center;
+    justify-content: space-around;
+    gap: 25px;
+}
+.callout h2 {
+    color: #ffffff;
+}
+.callout p:not(.eyebrow){
+    color: #f8e4eb ;
+}
+.button-light {
+    background: #ffffff;
+    color: #8f4b65;
+    border-color: #ffffff;
+    white-space: nowrap;
+}
+.button-light:hover{
+    background:#fbeaf0;
+    border-color: #fbeaf0;
+    color: #8f4b65;
+}
+.area-section{
+    background: #fff7f9;
+}
+.area-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.area-card{
+    background: #ffffff;
+    padding: 25px;
+    border: 1px solid #f2dfe6;
+    border-radius: 8px;
+}
+.contact-section {
+    padding: 75px 0;
+}
+.contact-box {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    align-items: center;
+    background: #fff0f4;
+   padding: 40px;
+   border-radius: 8px;
+
+}
+.contact-details p{
+    margin-bottom: 8px;
+
+}
+.contact-details .button {
+    margin-top: 12px;
+}
+footer{
+    background:#5b2d40 ;
+    color: #faeaf0;
+    padding: 22px 0;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+    font-size: 14px;
+}
+footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+/* Tablet and mobile */
+@media (max-width:900px) {
+    .nav-container{
+        flex-wrap: wrap;
+        padding: 15px 0;
+    }
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+    .service-grid,
+    .area-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    h1{
+        font-size: 39px;
+    }
+}
+@media (max-width:600px){
+    .top-content{
+        justify-content: center;
+        text-align: center;
+    }
+    .nav-container{
+        justify-content: center;
+    }
+    nav{
+        gap: 12px;
+    }
+    nav a {
+        font-size: 13px;
+
+    }
+    .hero{
+        padding: 65px 0;
+    }
+    h1{
+        font-size: 15px;
+    }
+    .trust-grid,
+    .service-grid,
+    .area-grid{
+        grid-template-columns: 1fr;
+    }
+    .section{
+        padding: 55px 0;
+    }
+    .section-heading h2,
+    .contact-box h2,
+    .callout h2 {
+        font-size: 27px;
+    }
+    .callout-content,
+    .contact-box{
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .contact-box{
+        padding: 25px;
+    }
+
+}
